@@ -1,15 +1,15 @@
 # TRESTRUL
 ## TRESTRUL Dictionary
 
-* [MAPLEAF](C_607)
-* [NMAPLEAF](C_607)
+* [MAPLEAF](C_493)
+* [NMAPLEAF](C_493)
 * [REMOVE-LEAF](S_removeHleaf)
 * [REMOVE-LEAF-IF](S_removeHleafHif)
 * [DOTREE](S_dotree)
 * [COLLECT-NODE](S_collectHnode)
-* [ASUBST](C_608)
+* [ASUBST](C_494)
 * [ASUBST-IF](S_asubstHif)
-* [ANSUBST](C_608)
+* [ANSUBST](C_494)
 * ANSUBST-IF
 * [TREE](S_tree)
 * [PROPER-TREE](S_properHtree)
